@@ -8,6 +8,7 @@ This public repository distributes Burn release metadata and assets. Claude Code
 
 ## Public Release Boundaries
 
+- Work starts only when the owner asks. Once asked, a README or icon edit goes straight to `main` with no second approval. Publish a release only when the owner asks for that release. Confirm before anything destructive or irreversible. Never put credentials, tokens or secret access links in commits, release notes, release assets or any other file or message.
 - Commit only public release material. Never commit source code, build scripts, internal documentation, credentials, tokens, endpoints, personal contact details, or anything describing the private repository's contents.
 - Never name or link the private repository. The README says the source is private and stops there.
 - Give each release exactly one asset named `Burn-<version>.zip` and plain release notes.
